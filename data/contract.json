@@ -58,7 +58,10 @@
           },
           "safety_tolerance": {
             "type": "integer",
-            "description": "Content safety threshold. 0-6 for generation, 0-2 for editing. Default: 2."
+            "max": 2,
+            "min": 0,
+            "default": 2,
+            "description": "Content safety threshold (0-2). Default: 2."
           },
           "callback_url": {
             "type": "string",
@@ -114,7 +117,10 @@
           },
           "safety_tolerance": {
             "type": "integer",
-            "description": "Content safety threshold. 0-6 for generation, 0-2 for editing. Default: 2."
+            "max": 2,
+            "min": 0,
+            "default": 2,
+            "description": "Content safety threshold (0-2). Default: 2."
           },
           "callback_url": {
             "type": "string",

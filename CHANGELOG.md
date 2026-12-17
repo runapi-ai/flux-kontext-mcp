@@ -1,5 +1,12 @@
 # Changelog
 
+## [v0.3.0](https://github.com/runapi-ai/flux-kontext-mcp/releases/tag/v0.3.0) - 2026-12-17
+
+### Changed
+- Restrict `safety_tolerance` to integers `0` through `2` (default `2`) across generation and editing in the embedded MCP contract.
+  Migration: Use an integer from `0` to `2` or omit `safety_tolerance`.
+
+
 ## [v0.2.3](https://github.com/runapi-ai/flux-kontext-mcp/releases/tag/v0.2.3) - 2026-11-30
 
 ### Changed
